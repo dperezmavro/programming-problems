@@ -30,7 +30,7 @@ func TestSolution(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.program, func(t *testing.T) {
-			res := solution('r', tt.program)
+			res := solutionA('r', tt.program)
 			if res != tt.want {
 				t.Errorf("wanted %d - got %d", tt.want, res)
 			}
