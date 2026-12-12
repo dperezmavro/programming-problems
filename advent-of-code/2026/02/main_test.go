@@ -2,7 +2,7 @@ package main
 
 import "testing"
 
-func TestSolution(t *testing.T) {
+func TestSolutionA(t *testing.T) {
 	tests := []struct {
 		program string
 		want    int
@@ -38,7 +38,7 @@ func TestSolution(t *testing.T) {
 	}
 }
 
-func TestSolution2A(t *testing.T) {
+func TestSolutionB(t *testing.T) {
 	type result struct {
 		distance int
 		program  string
@@ -67,6 +67,7 @@ func TestSolution2A(t *testing.T) {
 			program: "groovyyoyo",
 			want: result{
 				distance: 55,
+				program:  "rvgyyyoooo",
 			},
 		},
 
@@ -74,6 +75,7 @@ func TestSolution2A(t *testing.T) {
 			program: "roygbvroygbvroygbv",
 			want: result{
 				distance: 103,
+				program:  "rrrvvvbbbgggyyyooo",
 			},
 		},
 	}
